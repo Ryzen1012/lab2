@@ -1,0 +1,4 @@
+.skills { padding: 20px; background-color: #ffe6e6; border-left: 5px solid #ff4d4d; }
+.skill { margin: 15px 0; }
+.bar { width: 100%; background-color: #ffd6d6; border-radius: 20px; overflow: hidden; }
+.progress { height: 20px; background-color: #ff4d4d; border-radius: 20px; }

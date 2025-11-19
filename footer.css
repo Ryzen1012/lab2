@@ -1,0 +1,8 @@
+.footer {
+  text-align: center;
+  background-color: #ff9999;
+  padding: 15px;
+  color: white;
+  font-family: 'Arial', sans-serif;
+  border-top: 5px solid #ff4d4d;
+}
